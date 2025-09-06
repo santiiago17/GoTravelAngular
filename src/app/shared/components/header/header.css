@@ -4,6 +4,7 @@
     justify-content: center;
     align-items: center;
     height: 5em;
+    border-bottom: solid 1px #00000055;
 }
 
 .container-logo{
@@ -11,8 +12,18 @@
     width: 40%;
     display: flex;
     align-items: center;
-    gap: 2rem;
+    gap: 2rem;   
     padding-left: 3rem;
+}
+
+.container-logo a{
+    /* border: solid 1px red; */
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    height: 60px;
+    border-radius: 50%;
 }
 
 .img-logo{
