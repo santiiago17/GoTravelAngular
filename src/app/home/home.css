@@ -1,0 +1,62 @@
+.main{
+    /* border: red solid 1px; */
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image:linear-gradient(transparent 40%, white 100%),
+    url('/assets/playa.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.container-home{
+    /* border: red solid 1px; */
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.container-home h2{
+    font-size: 5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px #00000080;
+}
+.container-home p{
+    font-size: 1.5rem;
+    width: 70%;
+    line-height: 2.5rem;
+    text-shadow: 1px 1px 3px #00000080;
+}
+.container-home p span{
+    font-weight: 900;
+    /* color: #0070C0; */
+}
+
+.btn-explorar{
+    width: 9rem;
+    height: 3.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #0070C0;
+    cursor: pointer;
+    margin-top: 1rem;
+    box-shadow: 2px 2px 3px #00000080;
+}.btn-explorar:hover{
+    background-color: #005A9C;
+    transition: 0.3s;
+    transform: scale(1.028);
+}.btn-explorar:active{
+    background-color: #003E6B;
+    transition: 0.1s;
+    transform: scale(1);
+}
+.btn-explorar a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
