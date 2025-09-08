@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-hotels',
-  imports: [Header],
+  imports: [Header, RouterModule],
   templateUrl: './hotels.html',
   styleUrl: './hotels.css'
 })
