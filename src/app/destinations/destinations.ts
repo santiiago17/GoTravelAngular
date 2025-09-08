@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-destinations',

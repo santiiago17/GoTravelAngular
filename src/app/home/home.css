@@ -37,14 +37,22 @@
     /* color: #0070C0; */
 }
 
+.ancla-btn{
+    width: 9rem;
+    height: 3.5rem;
+    margin-top: 1rem;
+    border-radius: 10rem;
+}
+
 .btn-explorar{
     width: 9rem;
     height: 3.5rem;
     border: none;
     border-radius: 5px;
     background-color: #0070C0;
+    color: white;
+    font-size: 1.2rem;
     cursor: pointer;
-    margin-top: 1rem;
     box-shadow: 2px 2px 3px #00000080;
 }.btn-explorar:hover{
     background-color: #005A9C;
@@ -54,9 +62,4 @@
     background-color: #003E6B;
     transition: 0.1s;
     transform: scale(1);
-}
-.btn-explorar a{
-    text-decoration: none;
-    color: white;
-    font-size: 1.2rem;
 }
