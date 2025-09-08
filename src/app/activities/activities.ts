@@ -2,11 +2,11 @@ import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
 
 @Component({
-  selector: 'app-activies',
+  selector: 'app-activities',
   imports: [Header],
-  templateUrl: './activies.html',
-  styleUrl: './activies.css'
+  templateUrl: './activities.html',
+  styleUrl: './activities.css'
 })
-export class Activies {
+export class Activities {
 
 }
