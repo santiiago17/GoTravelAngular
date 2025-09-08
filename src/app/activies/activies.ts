@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { Header } from '../shared/components/header/header';
 
 @Component({
   selector: 'app-activies',
-  imports: [],
+  imports: [Header],
   templateUrl: './activies.html',
   styleUrl: './activies.css'
 })
