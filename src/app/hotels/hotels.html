@@ -1,5 +1,80 @@
 <app-header></app-header>
 
-<br>
-<br>
-<h1>hotels works!</h1>
+<!-- <section class="page hoteles">
+    <h1>Hoteles Recomendados</h1>
+    <p>Encuentra alojamiento cómodo y seguro para tu viaje.</p>
+
+    <div class="hotel-list">
+        <div class="hotel">
+            <img src="assets/hotel1.jpg" alt="Hotel Vista Mar">
+            <div>
+                <h3>Hotel Vista Mar</h3>
+                <p>Habitaciones con vista al mar y desayuno incluido.</p>
+            </div>
+    </div>
+
+        <div class="hotel">
+            <img src="assets/hotel2.jpg" alt="Eco Lodge">
+            <div>
+                <h3>Eco Lodge</h3>
+                <p>Un lugar sostenible en medio de la naturaleza.</p>
+            </div>
+        </div>
+
+        <div class="hotel">
+            <img src="assets/hotel3.jpg" alt="City Center Inn">
+            <div>
+                <h3>City Center Inn</h3>
+                <p>Ubicación céntrica, ideal para explorar la ciudad.</p>
+            </div>
+        </div>
+</section> -->
+
+<div class="hotels-container">
+    <h1 class="title">Hoteles Recomendados</h1>
+
+    <div class="hotels-grid">
+
+        <div class="hotel-card">
+            <img [src]="hotel1.image" class="hotel-image" />
+            <div class="hotel-info">
+                <h2>{{ hotel1.name }}</h2>
+                <p class="location">{{ hotel1.location }}</p>
+                <p class="price">Desde {{ hotel1.price }} / noche</p>
+                <button class="book-btn">Reservar</button>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img [src]="hotel2.image" class="hotel-image" />
+            <div class="hotel-info">
+                <h2>{{ hotel2.name }}</h2>
+                <p class="location">{{ hotel2.location }}</p>
+                <p class="price">Desde {{ hotel2.price }} / noche</p>
+                <button class="book-btn">Reservar</button>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img [src]="hotel3.image" class="hotel-image" />
+            <div class="hotel-info">
+                <h2>{{ hotel3.name }}</h2>
+                <p class="location">{{ hotel3.location }}</p>
+                <p class="price">Desde {{ hotel3.price }} / noche</p>
+                <button class="book-btn">Reservar</button>
+            </div>
+        </div>
+
+        <div class="hotel-card">
+            <img [src]="hotel4.image" class="hotel-image" />
+            <div class="hotel-info">
+                <h2>{{ hotel4.name }}</h2>
+                <p class="location">{{ hotel4.location }}</p>
+                <p class="price">Desde {{ hotel4.price }} / noche</p>
+                <button class="book-btn">Reservar</button>
+            </div>
+        </div>
+
+
+    </div>
+</div>
