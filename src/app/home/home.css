@@ -1,6 +1,6 @@
 .main{
     /* border: red solid 1px; */
-    min-height: 88vh;
+    min-height: 89vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -54,9 +54,9 @@
     font-size: 1.2rem;
     cursor: pointer;
     box-shadow: 2px 2px 3px #00000080;
+    transition: 0.3s;
 }.btn-explorar:hover{
     background-color: #005A9C;
-    transition: 0.3s;
     transform: scale(1.028);
 }.btn-explorar:active{
     background-color: #003E6B;

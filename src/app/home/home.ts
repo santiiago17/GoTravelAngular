@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
 import { RouterModule } from '@angular/router';
+import { Footer } from '../shared/components/footer/footer';
 
 @Component({
   selector: 'app-home',
-  imports: [Header, RouterModule],
+  imports: [Header, Footer, RouterModule],
   templateUrl: './home.html',
   styleUrl: './home.css'
 })
