@@ -52,10 +52,10 @@
     display: flex;
     gap: 4rem;
 }
-
-.item-nabvar :hover{
-    color: #019EFF;
+.item-nabvar{
     transition: 0.3s;
+}.item-nabvar :hover{
+    color: #019EFF;
 }
 
 .item-nabvar a{
