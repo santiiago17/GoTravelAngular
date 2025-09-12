@@ -2,10 +2,11 @@ import { Component } from '@angular/core';
 import { Header } from '../shared/components/header/header';
 import { RouterModule } from '@angular/router';
 import { Footer } from '../shared/components/footer/footer';
+import { ReserveButton } from '../shared/components/reserve-button/reserve-button';
 
 @Component({
   selector: 'app-hotels',
-  imports: [Header, Footer, RouterModule],
+  imports: [Header, Footer, ReserveButton, RouterModule],
   templateUrl: './hotels.html',
   styleUrl: './hotels.css'
 })

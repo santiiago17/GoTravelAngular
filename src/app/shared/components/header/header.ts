@@ -1,10 +1,9 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
-import { Destinations } from '../../../destinations/destinations';
+import { Nav } from '../nav/nav';
 
 @Component({
   selector: 'app-header',
-  imports: [RouterModule],
+  imports: [Nav],
   templateUrl: './header.html',
   styleUrl: './header.css'
 })

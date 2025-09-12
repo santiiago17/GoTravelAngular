@@ -72,13 +72,28 @@ textarea:focus {
 }
 
 .contact-info {
-    text-align: center;
+    /* border: solid 1px red; */
+    /* text-align: center; */
     font-size: 0.95rem;
     color: #2d3748;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* gap: 2rem; */
+
+}
+
+.contact-info div{
+    /* border: solid 1px red; */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
 }
 
 .contact-info h2 {
     font-size: 1.3rem;
     margin-bottom: 0.5rem;
     color: #2c5282;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
 }

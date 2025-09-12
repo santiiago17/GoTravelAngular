@@ -38,11 +38,11 @@
     box-shadow: 1px 1px 3px #000000a0;
     transition: 0.3s;
     background-color: transparent;
-    background-color: #0063aa;
 }
 
 .scroll-top-btn:hover{
     transform: scale(1.04);
+    background-color: #0063aa;
     cursor: pointer;
 }.scroll-top-btn:active{
     transform: scale(0.98);

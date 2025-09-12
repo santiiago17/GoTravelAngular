@@ -13,7 +13,6 @@
     display: flex;
     align-items: center;
     gap: 2rem;   
-    padding-left: 3rem;
 }
 
 .container-logo a{
@@ -38,30 +37,3 @@
     font-weight: 700;
     text-shadow: 1px 1px 3px #00000080;
 }
-
-.nabvar{
-    /* border: solid 1px red; */
-    width: 60%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.nabvar ul{
-    list-style: none;
-    display: flex;
-    gap: 4rem;
-}
-.item-nabvar{
-    transition: 0.3s;
-}.item-nabvar :hover{
-    color: #019EFF;
-}
-
-.item-nabvar a{
-    text-decoration: none;
-    color: black;
-    font-size: 1.2rem;
-    text-shadow: 0px 0px 2px #00000080;
-}
-
